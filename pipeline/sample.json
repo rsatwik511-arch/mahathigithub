@@ -17,6 +17,7 @@
 				"typeProperties": {
 					"source": {
 						"type": "PostgreSqlV2Source",
+						"query": "SELECT * FROM PUBLIC.HOSPITALS",
 						"queryTimeout": "02:00:00"
 					},
 					"sink": {
@@ -47,7 +48,11 @@
 				"outputs": [
 					{
 						"referenceName": "Parquet1",
-						"type": "DatasetReference"
+						"type": "DatasetReference",
+						"parameters": {
+							"abcdef": "sample",
+							"ghijk": "test"
+						}
 					}
 				]
 			}
